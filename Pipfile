@@ -1,0 +1,44 @@
+[[source]]
+name = "pypi"
+url = "https://pypi.org/simple"
+verify_ssl = true
+
+[dev-packages]
+
+[requires]
+python_version = "3.14"
+
+[packages]
+python-slugify=">=8.0.0"
+requests="*"
+dateparser="*"
+us="*"
+gunicorn = "*"
+psutil="*"
+django="*"
+djangorestframework="*"
+django-filter="*"
+django-shopify-webhook = ">=0.6.0"
+uwsgi = "*"
+Jinja2 = "*"
+dotenv="*"
+blake3="*"
+scp="*"
+paramiko="*"
+playwright="*"
+website-downloader="*"
+GitPython="*"
+PyGithub="*"
+python-liquid="*"
+django-admin-ordering="*"
+channels="*"
+dict-recursive-update="*"
+channels-redis="*"
+dnspython="*"
+daphne="*"
+jmespath="*"
+# sudo apt install libasound2-dev libatk-adaptor libnspr4 libnss3 libxdamage1
+python-magic="*"
+django-websocket-redis="*"
+
+#pip install channels[daphne]
